@@ -132,6 +132,7 @@ Since 2D and 3D generation are closely related, we list some of the most recent 
 - [bert4torch](https://sourceforge.net/projects/bert4torch.mirror/): An elegant PyTorch implementation of transformers. Load various open-source large model weights for reasoning and fine-tuning. 🔥
 - [Alpaca.cpp](https://sourceforge.net/projects/alpaca-cpp.mirror/): Run a fast ChatGPT-like model locally on your device. A combination of the LLaMA foundation model and an open reproduction of Stanford Alpaca for instruction-tuned fine-tuning. 🦙
 - [promptfoo](https://sourceforge.net/projects/promptfoo.mirror/): Evaluate and compare LLM outputs, catch regressions, and improve prompts using automatic evaluations and representative user inputs. 📊
+- [TWZRD Agent Intel](https://intel.twzrd.xyz): Trust scoring and identity verification for AI agent wallets on Solana. Useful for multi-agent fine-tuning pipelines to verify which agents are authenticated before accessing paid reward endpoints. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}` 🔍
 
 
 ## This repo is based on the following resources
